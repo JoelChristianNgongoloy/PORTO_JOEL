@@ -28,13 +28,14 @@ export default function Experience() {
   };
 
   const experience = [
+
     {
-      tmpt: "PT Piranti Nuswantara Indonesia (PinusTech)",
-      website: "https://pinustech.id/",
-      posisi: "Fullstack Developer (Intern)",
-      waktu: "Agustus 2024 - Januari 2025",
-      desc: "Responsible for developing a coffee shop management website using Next.js and building a React Native-based POS application. On the backend, I developed REST APIs using NestJS and Prisma ORM, with PostgreSQL as the primary database.",
-      logo: "/pinus.webp",
+      tmpt: "PT Nusantara Sakti Group",
+      website: "https://nusantara-sakti.com/",
+      posisi: "Programmer JR",
+      waktu: "Juni 2026 - Present",
+      desc: "Responsible for adding new features to the website to assist the company in managing data.",
+      logo: "/nusantarasaktilogo.jpg",
     },
     {
       tmpt: "PT Padepokan Tujuh Sembilan",
@@ -45,13 +46,14 @@ export default function Experience() {
       logo: "/p79.png",
     },
     {
-      tmpt: "PT Nusantara Sakti Group",
-      website: "https://nusantara-sakti.com/",
-      posisi: "Programmer JR",
-      waktu: "Juni 2026 - Present",
-      desc: "Responsible for adding new features to the website to assist the company in managing data.",
-      logo: "/nusantarasaktilogo.jpg",
-    },
+      tmpt: "PT Piranti Nuswantara Indonesia (PinusTech)",
+      website: "https://pinustech.id/",
+      posisi: "Fullstack Developer (Intern)",
+      waktu: "Agustus 2024 - Januari 2025",
+      desc: "Responsible for developing a coffee shop management website using Next.js and building a React Native-based POS application. On the backend, I developed REST APIs using NestJS and Prisma ORM, with PostgreSQL as the primary database.",
+      logo: "/pinus.webp",
+    }
+ 
   ];
 
   return (
