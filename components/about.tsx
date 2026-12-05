@@ -116,7 +116,7 @@ export default function About() {
           {/* 📄 Tombol CV */}
           <div className="flex justify-center lg:justify-start">
             <a
-              href="/CV - Joel Christian Ngongoloy.pdf"
+              href="/CV-JOEL.pdf"
               target="_blank"
               rel="noopener noreferrer"
               className="px-5 sm:px-8 py-2 sm:py-3 bg-transparent border-2 rounded-xl border-neonSky text-neonSky font-semibold hover:bg-neonPurple hover:shadow-lg hover:shadow-neonPurple transition"
